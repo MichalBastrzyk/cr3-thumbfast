@@ -1,0 +1,14 @@
+[package]
+name = "cr3-thumbfast"
+version = "0.1.0"
+edition = "2021"
+description = "Ultra-fast CR3 embedded thumbnail extractor"
+license = "MIT"
+readme = "README.md"
+
+[features]
+default = ["mmap"]
+mmap = ["memmap2"]
+
+[dependencies]
+memmap2 = { version = "0.9", optional = true }
